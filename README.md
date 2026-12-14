@@ -44,3 +44,4 @@ The original training configuration and preprocessing procedures must be maintai
 - models/ – Trained machine-learning models.
 - scripts/ – Main application scripts.
 - README
+- Environment etc.
