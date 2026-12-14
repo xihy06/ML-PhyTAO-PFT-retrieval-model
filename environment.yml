@@ -1,0 +1,14 @@
+name: ml-phytao
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy<2
+  - xarray
+  - netcdf4
+  - dask
+  - joblib
+  - scikit-learn
+  - xgboost
+  - pyyaml
+  - pip

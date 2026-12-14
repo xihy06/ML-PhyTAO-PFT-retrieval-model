@@ -1,0 +1,11 @@
+# Python package dependencies for the ML-PhyTAO PFT prediction workflow.
+# The Conda environment in environment.yml is the recommended installation route.
+# These are compatibility-oriented constraints, not a fully locked environment.
+numpy<2
+xarray
+netCDF4
+dask
+joblib
+scikit-learn
+xgboost
+PyYAML
